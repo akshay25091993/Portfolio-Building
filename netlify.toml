@@ -1,6 +1,6 @@
 [build]
-  publish = "."
-  command = "echo 'Already built'"
+  publish = "build"
+  command = "yarn build"
 
 [[redirects]]
   from = "/*"
@@ -9,6 +9,7 @@
 
 [build.environment]
   NODE_VERSION = "18"
+  YARN_VERSION = "1.22.19"
 
 [[headers]]
   for = "/*"
